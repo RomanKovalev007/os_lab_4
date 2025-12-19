@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/static.dir/src/prog1.c.o -o static  -Wl,-rpath,/home/roman/prog/inst/os_lab_4/build libimplement1.so 

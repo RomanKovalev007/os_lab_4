@@ -1,0 +1,6 @@
+/home/roman/prog/inst/os_lab_4/build/CMakeFiles/implement1.dir
+/home/roman/prog/inst/os_lab_4/build/CMakeFiles/implement2.dir
+/home/roman/prog/inst/os_lab_4/build/CMakeFiles/static.dir
+/home/roman/prog/inst/os_lab_4/build/CMakeFiles/dynamic.dir
+/home/roman/prog/inst/os_lab_4/build/CMakeFiles/edit_cache.dir
+/home/roman/prog/inst/os_lab_4/build/CMakeFiles/rebuild_cache.dir
